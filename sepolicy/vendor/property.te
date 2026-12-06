@@ -1,0 +1,16 @@
+# Audio
+type vendor_audio_tuning_prop, property_type;
+
+# Camera
+type vendor_oplus_camera_prop, property_type;
+
+# Fingerprint
+type vendor_oplus_fingerprint_prop, property_type;
+
+# Radio
+type vendor_oplus_radio_prop, property_type;
+
+# Declared by A13's mediatek base policy (device/mediatek/sepolicy_vndr), not by A10's
+type vendor_mtk_crossmount_prop, property_type;
+type vendor_mtk_deinterlace_prop, property_type;
+type vendor_mtk_omx_core_prop, property_type;

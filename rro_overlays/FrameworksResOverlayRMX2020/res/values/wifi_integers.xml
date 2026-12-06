@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- merged from A13 WifiRes/TetheringRes overlays (A10 keeps these in framework-res) -->
+<resources>
+  <integer name="config_wifiDelayDisconnectOnImsLostMs">1000</integer>
+</resources>

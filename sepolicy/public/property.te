@@ -1,0 +1,12 @@
+# Audio
+type system_audio_tuning_prop, property_type;
+type system_oplus_audio_prop, property_type;
+
+# Camera
+type system_oplus_camera_prop, property_type;
+
+# Fingerprint
+type system_oplus_fingerprint_prop, property_type;
+
+# Sensors
+type system_oplus_sensor_prop, property_type;

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- merged from A13 WifiRes/TetheringRes overlays (A10 keeps these in framework-res) -->
+<resources>
+  <string name="config_wifi_tcp_buffers">524288,1048576,4525824,524288,1048576,4525824</string>
+</resources>
