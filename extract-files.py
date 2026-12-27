@@ -125,6 +125,7 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .add_needed('libprocessgroup_shim.so'),
     'vendor/bin/hw/mtkfusionrild': blob_fixup()
+        .add_needed('libshim_ril.so')
         .add_needed('libutils-v32.so'),
 
     'vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service': blob_fixup()
