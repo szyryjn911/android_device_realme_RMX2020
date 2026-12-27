@@ -11,3 +11,5 @@ vendor.oplus.hardware.orms::IOrmsHalProxy                                    u:o
 # Radio
 vendor.oplus.hardware.radio::IOplusRadio                                     u:object_r:hal_telephony_hwservice:s0
 vendor.oplus.hardware.appradio::IOplusAppRadio                               u:object_r:hal_telephony_hwservice:s0
+
+vendor.dolby.hardware.dms::IDms                          u:object_r:hal_dms_hwservice:s0
